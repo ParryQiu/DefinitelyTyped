@@ -1,6 +1,6 @@
 {
     "private": true,
     "dependencies": {
-        "electron": "^1.6.11"
+        "electron": "^39.2.7"
     }
 }
